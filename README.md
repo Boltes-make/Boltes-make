@@ -14,11 +14,11 @@ New Era University
 
 ## Certification
 
--https://courses.cognitiveclass.ai/certificates/e008c3723cc147eebf2ab1ee22216f91
--https://catalog-education.oracle.com/ords/certview/sharebadge?id=CDFD1468B946BA03F03CE0D82357AEA0A28BA83D2F9A7A2241590AA23FE1C487
--https://catalog-education.oracle.com/ords/certview/sharebadge?id=CDFD1468B946BA03F03CE0D82357AEA0A28BA83D2F9A7A2241590AA23FE1C487
--https://catalog-education.oracle.com/ords/certview/sharebadge?id=3C2B7A856D2651623A7926D079903AFD1E29257CB78FB78AE51169DAED395E4C
--
+https://courses.cognitiveclass.ai/certificates/e008c3723cc147eebf2ab1ee22216f91
+https://catalog-education.oracle.com/ords/certview/sharebadge?id=CDFD1468B946BA03F03CE0D82357AEA0A28BA83D2F9A7A2241590AA23FE1C487
+https://catalog-education.oracle.com/ords/certview/sharebadge?id=CDFD1468B946BA03F03CE0D82357AEA0A28BA83D2F9A7A2241590AA23FE1C487
+https://catalog-education.oracle.com/ords/certview/sharebadge?id=3C2B7A856D2651623A7926D079903AFD1E29257CB78FB78AE51169DAED395E4C
+
 
 ## Skill Sets
 
